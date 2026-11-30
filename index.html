@@ -1,42 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ООО БЕРГШТРИХ — Кадастр и геодезия</title>
-    <meta name="description" content="ООО БЕРГШТРИХ — кадастровые работы, землеустройство и геодезия в Калининграде и Калининградской области.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <title>ООО «БЕРГШТРИХ»</title>
 
-        html, body {
-            width: 100%;
-            height: 100%;
-            background: #e9edf2;
-            overflow: hidden;
-        }
+  <meta name="description" content="Официальная информация ООО «БЕРГШТРИХ».">
 
-        iframe {
-            display: block;
-            width: 100%;
-            height: 100%;
-            border: none;
-            background: white;
-        }
-    </style>
+  <meta name="theme-color" content="#ffffff">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+      scroll-behavior: auto;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1279px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .page {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1279 / 720;
+      object-fit: contain;
+      background: #ffffff;
+      margin: 0 auto 12px;
+      border: 0;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        background: #ffffff;
+      }
+
+      .page {
+        margin-bottom: 4px;
+      }
+    }
+
+    @media print {
+      body,
+      html {
+        background: #ffffff;
+      }
+
+      main {
+        max-width: none;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        break-after: page;
+        page-break-after: always;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <main>
+    <img class="page"
+         src="assets/page-01.png"
+         width="1279"
+         height="720"
+         alt="Страница 1"
+         fetchpriority="high"
+         decoding="sync">
 
-    <iframe
-        src="document.html"
-        title="ООО БЕРГШТРИХ — презентация компании">
-    </iframe>
-
+    <img class="page" src="assets/page-02.png" width="1279" height="720" alt="Страница 2" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-03.png" width="1279" height="720" alt="Страница 3" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-04.png" width="1279" height="720" alt="Страница 4" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-05.png" width="1279" height="720" alt="Страница 5" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-06.png" width="1279" height="720" alt="Страница 6" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-07.png" width="1279" height="720" alt="Страница 7" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-08.png" width="1279" height="720" alt="Страница 8" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-09.png" width="1279" height="720" alt="Страница 9" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-10.png" width="1279" height="720" alt="Страница 10" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-11.png" width="1279" height="720" alt="Страница 11" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-12.png" width="1279" height="720" alt="Страница 12" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-13.png" width="1279" height="720" alt="Страница 13" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-14.png" width="1279" height="720" alt="Страница 14" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-15.png" width="1279" height="720" alt="Страница 15" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-16.png" width="1279" height="720" alt="Страница 16" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-17.png" width="1279" height="720" alt="Страница 17" loading="lazy" decoding="async">
+    <img class="page" src="assets/page-18.png" width="1279" height="720" alt="Страница 18" loading="lazy" decoding="async">
+  </main>
 </body>
 </html>
-
-
